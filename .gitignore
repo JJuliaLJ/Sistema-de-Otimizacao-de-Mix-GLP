@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+simulacoes_glp.db
+sistema_otimizacao.log
+
+frontend-glp/node_modules/
+frontend-glp/dist/
+frontend-glp/.vite/
+
+.DS_Store
+Thumbs.db
+.vscode/
