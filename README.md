@@ -121,13 +121,7 @@ O sistema utiliza **SQLite** com a tabela `simulacoes` para persistir o históri
 | lucro_maximo | REAL | Lucro líquido máximo atingido no ponto ótimo (R$). |
 | classificacao | TEXT | Resultado do teste da segunda derivada (concavidade). |
 
-
 ```
-
-
-## Equipe
-
-- Júlia Labad Jatene
 
 ## Licença
 
