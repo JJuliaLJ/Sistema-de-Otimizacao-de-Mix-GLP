@@ -14,7 +14,6 @@ O sistema calcula o **mix ótimo de vendas** (**x*** para venda direta e **Q - x
 1. **Clone o repositório:**
    ```bash
    git clone <url-do-repositorio>
-   cd sistema_otimizacao_glp
    ```
 2. **Crie e ative um ambiente virtual (recomendado):**
    ```bash
@@ -38,7 +37,7 @@ O sistema calcula o **mix ótimo de vendas** (**x*** para venda direta e **Q - x
 
 5. **Em outro Terminal, configure e inicie o Front-end React:**
    ```bash
-   cd frontend_glp
+   cd frontend-glp
    npm install
    npm run dev
    ```
